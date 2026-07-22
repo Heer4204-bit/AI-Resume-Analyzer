@@ -1,4 +1,4 @@
-# AI-Resume-Analyzer📄
+# AI Resume Analyzer📄
 AI Resume Analyzer is a Machine Learning and NLP-based web application that analyzes resumes (PDF/DOCX), extracts important information, compares skills against job descriptions, and generates personalized improvement suggestions.
 
 Whether you're a student, fresher, or experienced professional, this tool helps optimize your resume for Applicant Tracking Systems (ATS) and recruiters.
